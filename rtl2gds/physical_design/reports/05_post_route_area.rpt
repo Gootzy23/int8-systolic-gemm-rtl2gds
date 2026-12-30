@@ -1,0 +1,18 @@
+    Hinst Name          Module Name          Inst Count           Total Area
+-------------------------------------------------------------------------
+gemm_core_16pe                                     7030            20457.756
+ g_row[0].g_col[1].u_pe pe_mac_15_65                357             1073.196
+ g_row[0].g_col[2].u_pe pe_mac_15_66                358             1074.222
+ g_row[0].g_col[3].u_pe pe_mac_15_67                336              989.748
+ g_row[1].g_col[0].u_pe pe_mac_15_68                364             1085.850
+ g_row[1].g_col[1].u_pe pe_mac_15_69                353             1096.794
+ g_row[1].g_col[2].u_pe pe_mac_15_70                368             1109.106
+ g_row[1].g_col[3].u_pe pe_mac_15_71                327             1011.294
+ g_row[2].g_col[0].u_pe pe_mac_15_72                364             1095.084
+ g_row[2].g_col[1].u_pe pe_mac_15_73                355             1104.660
+ g_row[2].g_col[2].u_pe pe_mac_15_74                364             1093.716
+ g_row[2].g_col[3].u_pe pe_mac_15_75                335             1021.896
+ g_row[3].g_col[0].u_pe pe_mac_15_76                338              996.930
+ g_row[3].g_col[1].u_pe pe_mac_15_77                327             1004.112
+ g_row[3].g_col[2].u_pe pe_mac_15_78                327             1007.532
+ g_row[3].g_col[3].u_pe pe_mac_15                   293              909.378

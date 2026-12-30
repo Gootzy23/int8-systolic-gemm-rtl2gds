@@ -1,0 +1,99 @@
+========================================================================
+INT8 GEMM Accelerator - Week 1 & Week 2 Zero-Python Regression (G0/G1/G2)
+========================================================================
+
+[STAGE G0] Toolchain smoke check
+[PASS] G0 _smoke_ok exit_code=0
+[NEG PASS] G0 _smoke_bad exit_code=1
+
+[COMPILE] Building 1-PE, 4-PE, 16-PE, and illegal 8-PE images
+[PASS] compile NUM_PE=1 (iverilog -g2001 -Wall, 0 warnings)
+[PASS] compile NUM_PE=4 (iverilog -g2001 -Wall, 0 warnings)
+[PASS] compile NUM_PE=16 (iverilog -g2001 -Wall, 0 warnings)
+[PASS] compile NUM_PE=8 (iverilog -g2001 -Wall, 0 warnings)
+
+[POSITIVE] Running 1-PE regression suite
+[PASS] 1-PE (basic_poison) -> PASS: basic_poison (NUM_PE=1, zero_outputs_verified=6)
+[PASS] 1-PE (arb_c) -> PASS: arb_c (NUM_PE=1, T_last=160)
+[PASS] 1-PE (arb_status) -> PASS: arb_status (NUM_PE=1, T_last=160)
+[PASS] 1-PE (arb_cycle) -> PASS: arb_cycle (NUM_PE=1, T_last=160)
+[PASS] 1-PE (mmio_proto_illegal_start) -> PASS: mmio_proto_illegal_start (NUM_PE=1)
+[PASS] 1-PE (post_corner) -> PASS: post_corner (NUM_PE=1)
+METRIC,NUM_PE=1,M=4,N=4,K=1,CYCLE=48,MAC_OPS=16,SRAM_RD=32,HOST_MMIO_TXNS=31
+METRIC,NUM_PE=1,M=4,N=4,K=4,CYCLE=96,MAC_OPS=64,SRAM_RD=128,HOST_MMIO_TXNS=37
+METRIC,NUM_PE=1,M=4,N=4,K=8,CYCLE=160,MAC_OPS=128,SRAM_RD=256,HOST_MMIO_TXNS=45
+METRIC,NUM_PE=1,M=4,N=4,K=16,CYCLE=288,MAC_OPS=256,SRAM_RD=512,HOST_MMIO_TXNS=61
+METRIC,NUM_PE=1,M=4,N=4,K=32,CYCLE=544,MAC_OPS=512,SRAM_RD=1024,HOST_MMIO_TXNS=93
+METRIC,NUM_PE=1,M=4,N=4,K=64,CYCLE=1056,MAC_OPS=1024,SRAM_RD=2048,HOST_MMIO_TXNS=157
+[PASS] 1-PE (sweep_18pt) -> PASS: sweep_18pt (NUM_PE=1)
+METRIC,NUM_PE=1,M=4,N=4,K=5,CYCLE=112,MAC_OPS=80,SRAM_RD=160,HOST_MMIO_TXNS=39
+[PASS] 1-PE (k5) -> PASS: k5 (NUM_PE=1)
+[PASS] 1-PE (pulse_sparse) -> PASS: pulse_sparse (NUM_PE=1)
+METRIC,NUM_PE=1,M=8,N=8,K=8,CYCLE=640,MAC_OPS=512,SRAM_RD=1024,HOST_MMIO_TXNS=113
+[PASS] 1-PE (tile_8x8) -> PASS: tile_8x8 (NUM_PE=1)
+METRIC,NUM_PE=1,M=64,N=64,K=64,CYCLE=270336,MAC_OPS=262144,SRAM_RD=524288,HOST_MMIO_TXNS=6217
+[PASS] 1-PE (max_64x64) -> PASS: max_64x64 (NUM_PE=1, max_a=1023, max_b=1023, max_c=1023)
+
+[POSITIVE] Running 4-PE regression suite
+[PASS] 4-PE (basic_poison) -> PASS: basic_poison (NUM_PE=4, zero_outputs_verified=6)
+[PASS] 4-PE (arb_c) -> PASS: arb_c (NUM_PE=4, T_last=40)
+[PASS] 4-PE (arb_status) -> PASS: arb_status (NUM_PE=4, T_last=40)
+[PASS] 4-PE (arb_cycle) -> PASS: arb_cycle (NUM_PE=4, T_last=40)
+[PASS] 4-PE (mmio_proto_illegal_start) -> PASS: mmio_proto_illegal_start (NUM_PE=4)
+[PASS] 4-PE (post_corner) -> PASS: post_corner (NUM_PE=4)
+METRIC,NUM_PE=4,M=4,N=4,K=1,CYCLE=12,MAC_OPS=16,SRAM_RD=8,HOST_MMIO_TXNS=31
+METRIC,NUM_PE=4,M=4,N=4,K=4,CYCLE=24,MAC_OPS=64,SRAM_RD=32,HOST_MMIO_TXNS=37
+METRIC,NUM_PE=4,M=4,N=4,K=8,CYCLE=40,MAC_OPS=128,SRAM_RD=64,HOST_MMIO_TXNS=45
+METRIC,NUM_PE=4,M=4,N=4,K=16,CYCLE=72,MAC_OPS=256,SRAM_RD=128,HOST_MMIO_TXNS=61
+METRIC,NUM_PE=4,M=4,N=4,K=32,CYCLE=136,MAC_OPS=512,SRAM_RD=256,HOST_MMIO_TXNS=93
+METRIC,NUM_PE=4,M=4,N=4,K=64,CYCLE=264,MAC_OPS=1024,SRAM_RD=512,HOST_MMIO_TXNS=157
+[PASS] 4-PE (sweep_18pt) -> PASS: sweep_18pt (NUM_PE=4)
+METRIC,NUM_PE=4,M=4,N=4,K=5,CYCLE=28,MAC_OPS=80,SRAM_RD=40,HOST_MMIO_TXNS=39
+[PASS] 4-PE (k5) -> PASS: k5 (NUM_PE=4)
+[PASS] 4-PE (pulse_sparse) -> PASS: pulse_sparse (NUM_PE=4)
+METRIC,NUM_PE=4,M=8,N=8,K=8,CYCLE=160,MAC_OPS=512,SRAM_RD=256,HOST_MMIO_TXNS=113
+[PASS] 4-PE (tile_8x8) -> PASS: tile_8x8 (NUM_PE=4)
+METRIC,NUM_PE=4,M=64,N=64,K=64,CYCLE=67584,MAC_OPS=262144,SRAM_RD=131072,HOST_MMIO_TXNS=6217
+[PASS] 4-PE (max_64x64) -> PASS: max_64x64 (NUM_PE=4, max_a=1023, max_b=1023, max_c=1023)
+
+[POSITIVE] Running 16-PE regression suite
+[PASS] 16-PE (basic_poison) -> PASS: basic_poison (NUM_PE=16, zero_outputs_verified=6)
+[PASS] 16-PE (arb_c) -> PASS: arb_c (NUM_PE=16, T_last=19)
+[PASS] 16-PE (arb_status) -> PASS: arb_status (NUM_PE=16, T_last=19)
+[PASS] 16-PE (arb_cycle) -> PASS: arb_cycle (NUM_PE=16, T_last=19)
+[PASS] 16-PE (mmio_proto_illegal_start) -> PASS: mmio_proto_illegal_start (NUM_PE=16)
+[PASS] 16-PE (post_corner) -> PASS: post_corner (NUM_PE=16)
+METRIC,NUM_PE=16,M=4,N=4,K=1,CYCLE=12,MAC_OPS=16,SRAM_RD=2,HOST_MMIO_TXNS=31
+METRIC,NUM_PE=16,M=4,N=4,K=4,CYCLE=15,MAC_OPS=64,SRAM_RD=8,HOST_MMIO_TXNS=37
+METRIC,NUM_PE=16,M=4,N=4,K=8,CYCLE=19,MAC_OPS=128,SRAM_RD=16,HOST_MMIO_TXNS=45
+METRIC,NUM_PE=16,M=4,N=4,K=16,CYCLE=27,MAC_OPS=256,SRAM_RD=32,HOST_MMIO_TXNS=61
+METRIC,NUM_PE=16,M=4,N=4,K=32,CYCLE=43,MAC_OPS=512,SRAM_RD=64,HOST_MMIO_TXNS=93
+METRIC,NUM_PE=16,M=4,N=4,K=64,CYCLE=75,MAC_OPS=1024,SRAM_RD=128,HOST_MMIO_TXNS=157
+[PASS] 16-PE (sweep_18pt) -> PASS: sweep_18pt (NUM_PE=16)
+METRIC,NUM_PE=16,M=4,N=4,K=5,CYCLE=16,MAC_OPS=80,SRAM_RD=10,HOST_MMIO_TXNS=39
+[PASS] 16-PE (k5) -> PASS: k5 (NUM_PE=16)
+[PASS] 16-PE (pulse_sparse) -> PASS: pulse_sparse (NUM_PE=16)
+METRIC,NUM_PE=16,M=8,N=8,K=8,CYCLE=76,MAC_OPS=512,SRAM_RD=64,HOST_MMIO_TXNS=113
+[PASS] 16-PE (tile_8x8) -> PASS: tile_8x8 (NUM_PE=16)
+METRIC,NUM_PE=16,M=64,N=64,K=64,CYCLE=19200,MAC_OPS=262144,SRAM_RD=32768,HOST_MMIO_TXNS=6217
+[PASS] 16-PE (max_64x64) -> PASS: max_64x64 (NUM_PE=16, max_a=1023, max_b=1023, max_c=1023)
+
+[NEGATIVE] Running fault-injection & illegal-input negative tests
+[NEG PASS] bad_num_pe_8 rc=1 -> FATAL: unsupported NUM_PE=8
+[NEG PASS] missing_case rc=1 -> CASE_ERR: missing required +case=<name> argument
+[NEG PASS] unknown_case rc=1 -> CASE_ERR: unknown +case=nonexistent_case
+[NEG PASS] neg_missing_file rc=1 -> LOAD_ERR: cannot open file='../vectors/neg/does_not_exist.hex'
+[NEG PASS] neg_short_lines rc=1 -> LOAD_ERR: file='../vectors/neg/bad_short_lines.hex' line=7 col=1 unexpected EOF (expected 8 lines)
+[NEG PASS] neg_long_line rc=1 -> LOAD_ERR: file='../vectors/neg/bad_long_line.hex' line=3 col=9 line too long (unexpected char 0x00000038)
+[NEG PASS] neg_bad_char rc=1 -> LOAD_ERR: file='../vectors/neg/bad_char.hex' line=2 col=8 illegal hex char 0x00000047
+[NEG PASS] neg_short_width rc=1 -> LOAD_ERR: file='../vectors/neg/bad_short_width.hex' line=2 col=8 short line (got 7 hex chars)
+[NEG PASS] neg_extra_lines rc=1 -> LOAD_ERR: file='../vectors/neg/bad_extra_lines.hex' line=9 col=1 trailing data after 8 expected lines (char 0x00000032)
+[NEG PASS] neg_no_eof_nl rc=1 -> LOAD_ERR: file='../vectors/neg/bad_no_eof_nl.hex' line=8 col=9 missing newline at EOF
+[NEG PASS] neg_empty_line rc=1 -> LOAD_ERR: file='../vectors/neg/bad_empty_line.hex' line=3 col=1 empty line
+[NEG PASS] neg_bad_golden_1 rc=1 -> MISMATCH_ERR: addr=0x401c idx=7 got=0x00002fe8 exp=0x00002fe9
+[NEG PASS] neg_bad_golden_4 rc=1 -> MISMATCH_ERR: addr=0x401c idx=7 got=0x00002fe8 exp=0x00002fe9
+[NEG PASS] neg_bad_golden16 rc=1 -> MISMATCH_ERR: addr=0x401c idx=7 got=0x00002fe8 exp=0x00002fe9
+
+========================================================================
+SUMMARY: PASS=53 FAIL=0 LOG=sim/run/week12_regression.log
+========================================================================

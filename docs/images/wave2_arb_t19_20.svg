@@ -1,0 +1,101 @@
+<svg viewBox="0 0 740 316" width="100%" xmlns="http://www.w3.org/2000/svg" style="background:#fff; border:0.6pt solid #000;">
+  <text x="370" y="15" text-anchor="middle" font-family="SimHei, Consolas, sans-serif" font-size="9.2" fill="#000">Icarus Verilog 实测 VCD 波形：第 19/20 拍末写沿 MMIO 仲裁拒绝与次拍合法读回（wave2_arb_t19_20.vcd）</text>
+  <line x1="118" y1="32" x2="724" y2="32" stroke="#000" stroke-width="0.7"/>
+  <line x1="158.4" y1="30" x2="158.4" y2="308" stroke="#e2e2e2" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="158.4" y="28" text-anchor="middle" font-family="Times New Roman" font-size="7.5" fill="#000">580ns</text>
+  <line x1="239.2" y1="30" x2="239.2" y2="308" stroke="#e2e2e2" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="239.2" y="28" text-anchor="middle" font-family="Times New Roman" font-size="7.5" fill="#000">600ns</text>
+  <line x1="320" y1="30" x2="320" y2="308" stroke="#e2e2e2" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="320" y="28" text-anchor="middle" font-family="Times New Roman" font-size="7.5" fill="#000">620ns</text>
+  <line x1="400.8" y1="30" x2="400.8" y2="308" stroke="#e2e2e2" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="400.8" y="28" text-anchor="middle" font-family="Times New Roman" font-size="7.5" fill="#000">640ns</text>
+  <line x1="481.6" y1="30" x2="481.6" y2="308" stroke="#e2e2e2" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="481.6" y="28" text-anchor="middle" font-family="Times New Roman" font-size="7.5" fill="#000">660ns</text>
+  <line x1="562.4" y1="30" x2="562.4" y2="308" stroke="#e2e2e2" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="562.4" y="28" text-anchor="middle" font-family="Times New Roman" font-size="7.5" fill="#000">680ns</text>
+  <line x1="643.2" y1="30" x2="643.2" y2="308" stroke="#e2e2e2" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="643.2" y="28" text-anchor="middle" font-family="Times New Roman" font-size="7.5" fill="#000">700ns</text>
+  <line x1="724" y1="30" x2="724" y2="308" stroke="#e2e2e2" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="724" y="28" text-anchor="middle" font-family="Times New Roman" font-size="7.5" fill="#000">720ns</text>
+  <text x="113" y="49.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">clk</text>
+  <polyline points="118,54 138.2,54 138.2,39 158.4,39 158.4,54 178.6,54 178.6,39 198.8,39 198.8,54 219,54 219,39 239.2,39 239.2,54 259.4,54 259.4,39 279.6,39 279.6,54 299.8,54 299.8,39 320,39 320,54 340.2,54 340.2,39 360.4,39 360.4,54 380.6,54 380.6,39 400.8,39 400.8,54 421,54 421,39 441.2,39 441.2,54 461.4,54 461.4,39 481.6,39 481.6,54 501.8,54 501.8,39 522,39 522,54 542.2,54 542.2,39 562.4,39 562.4,54 582.6,54 582.6,39 602.8,39 602.8,54 623,54 623,39 643.2,39 643.2,54 663.4,54 663.4,39 683.6,39 683.6,54 703.8,54 703.8,39 724,39" fill="none" stroke="#000" stroke-width="0.7"/>
+  <rect x="1" y="58" width="738" height="22" fill="#f9f9f9"/>
+  <text x="113" y="71.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">core.state</text>
+  <polygon points="118,68.5 120.2,61 257.2,61 259.4,68.5 257.2,76 120.2,76" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="188.7" y="71.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">DRAIN</text>
+  <polygon points="259.4,68.5 261.6,61 418.8,61 421,68.5 418.8,76 261.6,76" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="340.2" y="71.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">WB</text>
+  <polygon points="421,68.5 423.2,61 721.8,61 724,68.5 721.8,76 423.2,76" fill="#fff" stroke="#000" stroke-width="0.75"/>
+  <text x="572.5" y="71.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">IDLE</text>
+  <text x="113" y="93.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">lane_we[3:0]</text>
+  <polygon points="118,90.5 120.2,83 257.2,83 259.4,90.5 257.2,98 120.2,98" fill="#fff" stroke="#000" stroke-width="0.75"/>
+  <text x="188.7" y="93.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">0</text>
+  <polygon points="259.4,90.5 261.6,83 418.8,83 421,90.5 418.8,98 261.6,98" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="340.2" y="93.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">F</text>
+  <polygon points="421,90.5 423.2,83 721.8,83 724,90.5 721.8,98 423.2,98" fill="#fff" stroke="#000" stroke-width="0.75"/>
+  <text x="572.5" y="93.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">0</text>
+  <rect x="1" y="102" width="738" height="22" fill="#f9f9f9"/>
+  <text x="113" y="115.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">wb_c_addr</text>
+  <polygon points="118,112.5 120.2,105 297.6,105 299.8,112.5 297.6,120 120.2,120" fill="#fff" stroke="#000" stroke-width="0.75"/>
+  <text x="208.9" y="115.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">0</text>
+  <polygon points="299.8,112.5 302,105 338,105 340.2,112.5 338,120 302,120" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="320" y="115.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">1</text>
+  <polygon points="340.2,112.5 342.4,105 378.4,105 380.6,112.5 378.4,120 342.4,120" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="360.4" y="115.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">2</text>
+  <polygon points="380.6,112.5 382.8,105 721.8,105 724,112.5 721.8,120 382.8,120" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="552.3" y="115.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">3</text>
+  <text x="113" y="137.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">wb_last</text>
+  <polyline points="118,142 380.6,142 380.6,127 421,127 421,142 724,142" fill="none" stroke="#000" stroke-width="1.0"/>
+  <rect x="1" y="146" width="738" height="22" fill="#f9f9f9"/>
+  <text x="113" y="159.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">mmio.req_valid</text>
+  <polyline points="118,164 400.8,164 400.8,149 441.2,149 441.2,149 481.6,149 481.6,149 522,149 522,149 562.4,149 562.4,149 602.8,149 602.8,149 643.2,149 643.2,149 683.6,149 683.6,149 724,149" fill="none" stroke="#000" stroke-width="1.0"/>
+  <text x="113" y="181.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">mmio.req_addr</text>
+  <polygon points="118,178.5 120.2,171 398.6,171 400.8,178.5 398.6,186 120.2,186" fill="#fff" stroke="#000" stroke-width="0.75"/>
+  <text x="259.4" y="181.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">0</text>
+  <polygon points="400.8,178.5 403,171 439,171 441.2,178.5 439,186 403,186" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="421" y="181.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">4030</text>
+  <polygon points="441.2,178.5 443.4,171 479.4,171 481.6,178.5 479.4,186 443.4,186" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="461.4" y="181.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">4030</text>
+  <polygon points="481.6,178.5 483.8,171 519.8,171 522,178.5 519.8,186 483.8,186" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="501.8" y="181.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">4034</text>
+  <polygon points="522,178.5 524.2,171 560.2,171 562.4,178.5 560.2,186 524.2,186" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="542.2" y="181.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">4038</text>
+  <polygon points="562.4,178.5 564.6,171 600.6,171 602.8,178.5 600.6,186 564.6,186" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="582.6" y="181.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">403C</text>
+  <polygon points="602.8,178.5 605,171 641,171 643.2,178.5 641,186 605,186" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="623" y="181.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">4000</text>
+  <polygon points="643.2,178.5 645.4,171 681.4,171 683.6,178.5 681.4,186 645.4,186" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="663.4" y="181.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">4004</text>
+  <polygon points="683.6,178.5 685.8,171 721.8,171 724,178.5 721.8,186 685.8,186" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="703.8" y="181.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">4008</text>
+  <rect x="1" y="190" width="738" height="22" fill="#f9f9f9"/>
+  <text x="113" y="203.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">mmio.rsp_valid</text>
+  <polyline points="118,208 421,208 421,193 724,193" fill="none" stroke="#000" stroke-width="1.0"/>
+  <text x="113" y="225.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">mmio.rsp_err</text>
+  <polyline points="118,230 421,230 421,215 461.4,215 461.4,230 724,230" fill="none" stroke="#000" stroke-width="1.0"/>
+  <rect x="1" y="234" width="738" height="22" fill="#f9f9f9"/>
+  <text x="113" y="247.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">status.busy</text>
+  <polyline points="118,237 421,237 421,252 724,252" fill="none" stroke="#000" stroke-width="1.0"/>
+  <text x="113" y="269.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">status.done</text>
+  <polyline points="118,274 421,274 421,259 724,259" fill="none" stroke="#000" stroke-width="1.0"/>
+  <rect x="1" y="278" width="738" height="22" fill="#f9f9f9"/>
+  <text x="113" y="291.5" text-anchor="end" font-family="Consolas, monospace" font-size="8" fill="#000">CYCLE_CNT</text>
+  <polygon points="118,288.5 120.2,281 136,281 138.2,288.5 136,296 120.2,296" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="128.1" y="291.1" text-anchor="middle" font-family="Consolas, monospace" font-size="6.5" fill="#000">11</text>
+  <polygon points="138.2,288.5 140.4,281 176.4,281 178.6,288.5 176.4,296 140.4,296" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="158.4" y="291.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">12</text>
+  <polygon points="178.6,288.5 180.8,281 216.8,281 219,288.5 216.8,296 180.8,296" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="198.8" y="291.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">13</text>
+  <polygon points="219,288.5 221.2,281 257.2,281 259.4,288.5 257.2,296 221.2,296" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="239.2" y="291.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">14</text>
+  <polygon points="259.4,288.5 261.6,281 297.6,281 299.8,288.5 297.6,296 261.6,296" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="279.6" y="291.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">15</text>
+  <polygon points="299.8,288.5 302,281 338,281 340.2,288.5 338,296 302,296" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="320" y="291.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">16</text>
+  <polygon points="340.2,288.5 342.4,281 378.4,281 380.6,288.5 378.4,296 342.4,296" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="360.4" y="291.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">17</text>
+  <polygon points="380.6,288.5 382.8,281 418.8,281 421,288.5 418.8,296 382.8,296" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="400.8" y="291.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">18</text>
+  <polygon points="421,288.5 423.2,281 721.8,281 724,288.5 721.8,296 423.2,296" fill="#efefef" stroke="#000" stroke-width="0.75"/>
+  <text x="572.5" y="291.1" text-anchor="middle" font-family="Consolas, monospace" font-size="7.2" fill="#000">19</text>
+</svg>

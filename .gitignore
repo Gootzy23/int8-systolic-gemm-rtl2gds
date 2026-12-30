@@ -1,0 +1,12 @@
+*.vvp
+*.vcd
+*.log
+!sim/run/week12_regression.log
+*.enc/
+*.spef
+*.sdf
+*.gif
+*.cmd*
+*.old
+__pycache__/
+.DS_Store
